@@ -26,7 +26,7 @@ Escreva no `CLAUDE.md` do projeto (o `/start-project` já escreve):
 - **Visualizador local.** A `setup-opendesign` baixa o `viewer.html` da
   branch main do GitHub; copie o que vem com a skill
   (`.claude/skills/opendesign/viewer.html`) para `opendesign/index.html`.
-- **`opendesign/` no `.gitignore`**: protótipo é local, não vai para a
+- **`/opendesign/` no `.gitignore`** (com a barra inicial; sem ela, ignora também a skill `.claude/skills/opendesign`): protótipo é local, não vai para a
   produção.
 - **O design system de verdade é o do código**; o de
   `opendesign/design-systems/` é cópia gerada dele.
