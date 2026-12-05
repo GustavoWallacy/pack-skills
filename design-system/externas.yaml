@@ -1,0 +1,52 @@
+# Skills de terceiros desta categoria: aqui fica só o endereço.
+# A instalação busca a versão mais nova na origem.
+# Campos: modelo em ../front-end/externas.yaml.
+
+- nome: building-components
+  para-que: componente novo ou alterado no DS — props, acessibilidade, teclado, composição, tipos
+  repositorio: https://github.com/vercel/components.build
+  pasta: skills/building-components
+  licenca: Apache-2.0
+
+# Storybook: as seis instalam juntas (uma opção na entrevista).
+- nome: storybook-init
+  para-que: instala o Storybook num projeto que ainda não tem
+  repositorio: https://github.com/storybookjs/skills
+  pasta: skills/storybook-init
+  grupo: storybook
+  licenca: não declarada
+
+- nome: storybook-setup
+  para-que: configura o preview e cria stories dos componentes reais
+  repositorio: https://github.com/storybookjs/skills
+  pasta: skills/storybook-setup
+  grupo: storybook
+  licenca: não declarada
+
+- nome: write-stories
+  para-que: regras para escrever stories (estados, play functions, mocks)
+  repositorio: https://github.com/storybookjs/skills
+  pasta: skills/write-stories
+  grupo: storybook
+  licenca: não declarada
+
+- nome: ui-review
+  para-que: monta uma página de revisão com os componentes e estados renderizados
+  repositorio: https://github.com/storybookjs/skills
+  pasta: skills/ui-review
+  grupo: storybook
+  licenca: não declarada
+
+- nome: test-stories
+  para-que: roda os testes das stories, com checagem de acessibilidade
+  repositorio: https://github.com/storybookjs/skills
+  pasta: skills/test-stories
+  grupo: storybook
+  licenca: não declarada
+
+- nome: component-docs
+  para-que: consulta props e uso dos componentes documentados no Storybook
+  repositorio: https://github.com/storybookjs/skills
+  pasta: skills/component-docs
+  grupo: storybook
+  licenca: não declarada

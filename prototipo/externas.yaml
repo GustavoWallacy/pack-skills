@@ -1,0 +1,62 @@
+# Skills de terceiros desta categoria: aqui fica só o endereço.
+# A instalação busca a versão mais nova na origem.
+# Campos: modelo em ../front-end/externas.yaml.
+
+# OpenDesign: as oito instalam juntas (uma opção na entrevista). Ficam de
+# fora frontend-design (mesmo nome da skill da Anthropic, estética própria)
+# e make-a-deck (slides). Cuidados ao usar: README.md desta pasta.
+- nome: opendesign
+  para-que: entrada — entrevista, lê o design system e escolhe a skill do artefato
+  repositorio: https://github.com/manalkaff/opendesign
+  pasta: skills/opendesign
+  grupo: opendesign
+  licenca: MIT
+
+- nome: setup-opendesign
+  para-que: cria a pasta opendesign/ com o visualizador e o manifest
+  repositorio: https://github.com/manalkaff/opendesign
+  pasta: skills/setup-opendesign
+  grupo: opendesign
+  licenca: MIT
+
+- nome: run-opendesign
+  para-que: sobe o servidor local de preview dos protótipos
+  repositorio: https://github.com/manalkaff/opendesign
+  pasta: skills/run-opendesign
+  grupo: opendesign
+  licenca: MIT
+
+- nome: wireframe
+  para-que: 3 a 5 esboços de baixa fidelidade (esqueleto) lado a lado
+  repositorio: https://github.com/manalkaff/opendesign
+  pasta: skills/wireframe
+  grupo: opendesign
+  licenca: MIT
+
+- nome: interactive-prototype
+  para-que: protótipo clicável de alta fidelidade, dados falsos, moldura de celular ou desktop
+  repositorio: https://github.com/manalkaff/opendesign
+  pasta: skills/interactive-prototype
+  grupo: opendesign
+  licenca: MIT
+
+- nome: make-tweakable
+  para-que: painel "Tweaks" dentro do protótipo para trocar variantes, cores e textos ao vivo
+  repositorio: https://github.com/manalkaff/opendesign
+  pasta: skills/make-tweakable
+  grupo: opendesign
+  licenca: MIT
+
+- nome: create-design-system
+  para-que: importa o design system do código para a pasta do OpenDesign
+  repositorio: https://github.com/manalkaff/opendesign
+  pasta: skills/create-design-system
+  grupo: opendesign
+  licenca: MIT
+
+- nome: handoff-to-claude-code
+  para-que: especificação da tela aprovada para implementar no código real
+  repositorio: https://github.com/manalkaff/opendesign
+  pasta: skills/handoff-to-claude-code
+  grupo: opendesign
+  licenca: MIT

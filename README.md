@@ -10,6 +10,8 @@ na entrevista do `/start-project`, cada categoria daqui vira uma pergunta.
 | Pasta | Assunto | Skills |
 |---|---|---|
 | [`front-end/`](front-end/) | telas, dashboards, direção visual | dashboard-bi 📁 · apple-hig-designer 📁 · frontend-design 🔗 · ui-ux-pro-max 🔗 |
+| [`design-system/`](design-system/) | montar e ver o design system | building-components 🔗 · Storybook (6 skills) 🔗 |
+| [`prototipo/`](prototipo/) | telas clicáveis antes do código | OpenDesign (8 skills) 🔗 |
 | [`banco-de-dados/`](banco-de-dados/) | SQL, schema, métricas do banco | metrics-analyst 📁 · supabase-postgres-best-practices 🔗 |
 | [`seguranca/`](seguranca/) | escrever e revisar código sensível | security-and-hardening 🔗 · security-review 🔗 |
 | [`fluxo/`](fluxo/) | pensar, planejar, manter o CLAUDE.md | brainstorm 📁 · gsd-core 🔗 · find-skills 🔗 · claude-md-improver 🔗 · agent-md-refactor 🔗 |

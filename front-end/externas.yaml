@@ -8,6 +8,8 @@
 #   pasta       caminho da skill dentro do repositório de origem
 #   instalar    (no lugar de "pasta") comando oficial, quando o autor pede
 #               para não copiar os arquivos
+#   grupo       (opcional) skills do mesmo grupo instalam juntas e viram UMA
+#               opção na entrevista (ex.: as 6 do Storybook)
 #   licenca     licença da origem
 
 - nome: frontend-design
